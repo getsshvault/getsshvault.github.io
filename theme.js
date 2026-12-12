@@ -1,39 +1,41 @@
 (() => {
-	const themeKey = "ssh-vault-appearance";
-	const root = document.documentElement;
-	let theme = "system";
+  const key = "ssh-vault-appearance";
+  const root = document.documentElement;
+  const system = window.matchMedia("(prefers-color-scheme: dark)");
+  let appearance = "light";
 
-	try {
-		const stored = localStorage.getItem(themeKey);
-		if (stored === "light" || stored === "dark") theme = stored;
-	} catch {
-		// The current page can still follow the platform preference.
-	}
+  try {
+    const preference = localStorage.getItem(key);
+    if (preference === "dark" || preference === "system") appearance = preference;
+  } catch {
+    // The default appearance works when storage is unavailable.
+  }
 
-	function applyTheme() {
-		if (theme === "system") delete root.dataset.theme;
-		else root.dataset.theme = theme;
-	}
+  function applyAppearance() {
+    const dark = appearance === "dark" || (appearance === "system" && system.matches);
+    root.dataset.theme = dark ? "dark" : "light";
+  }
 
-	applyTheme();
+  applyAppearance();
+  system.addEventListener("change", applyAppearance);
 
-	document.addEventListener("DOMContentLoaded", () => {
-		for (const control of document.querySelectorAll("[data-theme-control]")) {
-			const select = control.querySelector("[data-theme-select]");
-			select.value = theme;
-			control.hidden = false;
+  document.addEventListener("DOMContentLoaded", () => {
+    const control = document.querySelector("[data-theme-control]");
+    if (!control) return;
 
-			select.addEventListener("change", () => {
-				theme = select.value;
-				applyTheme();
+    const select = control.querySelector("[data-theme-select]");
+    select.value = appearance;
+    control.hidden = false;
 
-				try {
-					if (theme === "system") localStorage.removeItem(themeKey);
-					else localStorage.setItem(themeKey, theme);
-				} catch {
-					// The theme remains applied for this page.
-				}
-			});
-		}
-	});
+    select.addEventListener("change", () => {
+      appearance = select.value;
+      applyAppearance();
+
+      try {
+        localStorage.setItem(key, appearance);
+      } catch {
+        // The selected appearance still applies to the current page.
+      }
+    });
+  });
 })();
