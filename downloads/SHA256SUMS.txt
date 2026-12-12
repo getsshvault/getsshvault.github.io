@@ -1,0 +1,3 @@
+f6dbe338848f0e2ab56f26008ad042214d0f02d9dacbf13a70b60953f93f1198  ssh-manager-0.1.0-windows.zip
+b552ca1b3bd491943960460b705427a45e3eae0b14fd7ab2d76d2ddf4d1cd3a6  ssh_manager-0.1.0-py3-none-any.whl
+0d10470cbd1851159d5d342e0d7dc1f49a099c408380f0a96cfd48765e02fdca  ssh-manager-0.1.0-source.zip

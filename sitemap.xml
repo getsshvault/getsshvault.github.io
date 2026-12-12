@@ -1,4 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://getsshvault.github.io/</loc></url>
+  <url><loc>https://getsshvault.github.io/download/</loc></url>
+  <url><loc>https://getsshvault.github.io/docs/</loc></url>
+  <url><loc>https://getsshvault.github.io/docs/getting-started/</loc></url>
+  <url><loc>https://getsshvault.github.io/docs/troubleshooting/</loc></url>
+  <url><loc>https://getsshvault.github.io/docs/system-requirements/</loc></url>
+  <url><loc>https://getsshvault.github.io/docs/security/</loc></url>
+  <url><loc>https://getsshvault.github.io/privacy/</loc></url>
+  <url><loc>https://getsshvault.github.io/accessibility/</loc></url>
 </urlset>
