@@ -1,5 +1,8 @@
-Music
-Happy Beats / Business Moves Vol. 9 by Sascha Ende.
-https://ende.app/en
-CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
-The soundtrack uses a shortened excerpt, level adjustment and fades.
+SSH Manager • One word
+
+Original electronic score and motion graphics for SSH Manager.
+Interface and impact sounds by Kenney (CC0). https://kenney.nl/
+Keyboard Soundpack #1 by unicae_games (CC0).
+https://opengameart.org/content/keyboard-soundpack-1-typing-and-single-keystrokes
+The forest background was created with OpenAI image generation.
+The walkthrough uses simulated server data.

@@ -1,18 +1,34 @@
 WEBVTT
 
-00:00:00.200 --> 00:00:03.000
-SSH Manager. Your servers, one word away.
+00:00:00.000 --> 00:00:02.500
+[Keyboard taps]
+Still typing the full SSH command?
 
-00:00:03.000 --> 00:00:08.440
-In the dashboard, add a server with a short alias,
-its host, and a password or key.
+00:00:02.600 --> 00:00:04.800
+A private key, host, username and port.
 
-00:00:08.440 --> 00:00:12.650
-Check status to see if the host is reachable.
+00:00:04.850 --> 00:00:07.700
+[Electronic music starts]
+SSH Manager turns those into one word.
 
-00:00:12.650 --> 00:00:18.500
-Type lisegate in PowerShell.
-The remote prompt opens.
+00:00:07.800 --> 00:00:10.600
+Save the server with the alias “build”.
+The key is encrypted on this PC.
 
-00:00:18.500 --> 00:00:22.000
-SSH Manager. Download for Windows.
+00:00:10.750 --> 00:00:12.200
+Check status. The server is reachable.
+
+00:00:12.400 --> 00:00:14.500
+[Typing]
+Enter “build” in PowerShell.
+
+00:00:14.550 --> 00:00:16.400
+[Chime]
+The remote shell opens.
+
+00:00:16.550 --> 00:00:19.000
+Give each server its own name.
+
+00:00:19.150 --> 00:00:21.950
+SSH Manager for Windows.
+Your servers, one word away.
